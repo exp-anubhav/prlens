@@ -2,7 +2,7 @@
 
 > Audit any public GitHub Pull Request in **5 seconds** across a deterministic **100-point rubric** and generate copy-ready mentor review comments — zero login, zero backend required.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-10b981?style=for-the-badge&logo=vercel&logoColor=white)]([https://YOUR_VERCEL_URL](https://prlens-ruddy.vercel.app/))
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-10b981?style=for-the-badge&logo=vercel&logoColor=white)]([---](https://prlens-ruddy.vercel.app/))
 [![React](https://img.shields.io/badge/React-19-0f172a?style=for-the-badge&logo=react&logoColor=38bdf8)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-Fast%20Build-0f172a?style=for-the-badge&logo=vite&logoColor=a855f7)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)](https://tailwindcss.com/)
