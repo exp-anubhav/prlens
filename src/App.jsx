@@ -187,7 +187,7 @@ export default function App() {
             </span>
           </a>
           <a
-            href="https://github.com/YOUR_GITHUB_USERNAME/prlens"
+            href="https://github.com/exp-anubhav/prlens"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-lg border border-slate-800 bg-slate-900 px-3 py-2 text-sm font-medium text-slate-300 transition hover:border-slate-700 hover:text-white"
