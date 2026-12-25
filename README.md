@@ -74,3 +74,24 @@ prlens/
 │   └── index.css                 # Tailwind v4 setup & dark theme defaults
 ├── LICENSE
 └── package.json
+
+** Run Locally
+Bash
+# 1. Clone the repository
+git clone [https://github.com/exp-anubhav/prlens.git](https://github.com/exp-anubhav/prlens.git)
+cd prlens
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
+npm run dev
+Open http://localhost:5173 in your browser. To verify a production build, run npm run build.
+
+** Built With Codex
+Built and iteratively refined using OpenAI Codex as part of the SWoC Onboarding Challenge — including modular scoring architecture, lucide-react icon compatibility debugging, dynamic live PR sampling, stale-error state cleanup, and mobile responsiveness polish.
+
+** Author & License
+Created by Anubhav Bansal (@exp-anubhav).
+
+Released under the MIT License.
